@@ -1,0 +1,48 @@
+load("@build_bazel_rules_swift//swift:swift.bzl", "swift_library")
+
+swift_library(
+    name = "SnowSettingsUI",
+    module_name = "SnowSettingsUI",
+    srcs = glob([
+        "Sources/**/*.swift",
+    ]),
+    copts = [
+        "-warnings-as-errors",
+    ],
+    deps = [
+        "//Snowgram/SnowSettings:SnowSettings",
+        "//Snowgram/SnowStrings:SnowStrings",
+        "//Snowgram/SnowConfig:SnowConfig",
+        "//Snowgram/SnowTools:SnowTools",
+        "//Snowgram/SnowUdl:SnowUdl",
+        "//Snowgram/SnowMenu:SnowMenu",
+        "//Snowgram/SnowList:SnowList",
+        "//Snowgram/SnowListUI:SnowListUI",
+        "//Snowgram/SnowSkr:SnowSkr",
+        "//Snowgram/SnowZamok:SnowZamok",
+        "//Snowgram/SnowChatUI:SnowChatUI",
+        "//Snowgram/SnowProfUI:SnowProfUI",
+        "//Snowgram/SnowUved:SnowUved",
+        "//Snowgram/SnowUvedUI:SnowUvedUI",
+        "//Snowgram/SnowZashita:SnowZashita",
+        "//submodules/SSignalKit/SwiftSignalKit:SwiftSignalKit",
+        "//submodules/AsyncDisplayKit:AsyncDisplayKit",
+        "//submodules/Display:Display",
+        "//submodules/TelegramCore:TelegramCore",
+        "//submodules/TelegramPresentationData:TelegramPresentationData",
+        "//submodules/AccountContext:AccountContext",
+        "//submodules/ItemListUI:ItemListUI",
+        "//submodules/PresentationDataUtils:PresentationDataUtils",
+        "//submodules/AlertUI:AlertUI",
+        "//submodules/PromptUI:PromptUI",
+        "//submodules/UndoUI:UndoUI",
+        "//submodules/TextFormat:TextFormat",
+        "//submodules/TranslateUI:TranslateUI",
+        "//submodules/ComponentFlow:ComponentFlow",
+        "//submodules/TelegramUI/Components/SliderComponent:SliderComponent",
+        "//submodules/TelegramUI/Components/TextNodeWithEntities:TextNodeWithEntities",
+    ],
+    visibility = [
+        "//visibility:public",
+    ],
+)
